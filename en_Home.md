@@ -6,7 +6,7 @@ PSKK (Personaliz(ed|able) SKK) is an input method engine (IME) for IBus that pro
 
 ## Quick Links
 
-- [Background](en_Background) - How the PSKK got started
+- [Background](en_Background) - How the PSKK got started and its aim
 - [Getting Started](en_Getting-Started) - Installation and basic setup
 - [User Guide](en_User-Guide) - How to use PSKK
 - [Configuration](en_Configuration) - Settings and customization
